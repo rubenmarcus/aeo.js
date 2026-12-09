@@ -186,6 +186,6 @@
   },
   "dependencies": {
     "@types/minimatch": "^5.1.2",
-    "minimatch": "^10.2.2"
+    "minimatch": "^11.0.10"
   }
 }
